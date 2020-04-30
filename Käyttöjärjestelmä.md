@@ -24,3 +24,17 @@ Varsinainen paketin asennus tapahtuu komennolla:
 ```
 sudo dnf install webmin
 ```
+## Palomuuri
+Järjestelmän oletuspalomuuriin ` firewallD` asennettiin graafinen käyttöliittymä:
+
+```
+sudo yum install firewall-config
+```
+### Palomuurin säännöt
+
+Palomuuriin tehtiin seuraavat säännöt
+
+| Protokolla | Lähdeosoite | Kohdeosoite | Sääntö |
+|---|---|---|---|
+| TCP 80 | any | 192.168.196.130/32 | allow |
+| TCP 10000 | any | 192.168.196.130/32 | allow |
